@@ -1,0 +1,74 @@
+[gd_scene load_steps=12 format=3 uid="uid://2bxirschrlql"]
+
+[ext_resource type="Script" uid="uid://cawri0uo70uei" path="res://scripts/playa.gd" id="1_1ahx6"]
+[ext_resource type="Texture2D" uid="uid://dfvt0wbh6ot1m" path="res://assets/textures/world/DesertBackground.png" id="2_1e4c6"]
+[ext_resource type="Texture2D" uid="uid://c1c5udve3vjwd" path="res://assets/textures/world/SeaBackground.png" id="3_1tcq2"]
+[ext_resource type="PackedScene" uid="uid://bqmuio72vuugl" path="res://scenes/fishroad.tscn" id="3_jurps"]
+[ext_resource type="PackedScene" uid="uid://bdkiebg4556ph" path="res://scenes/player_1b.tscn" id="3_vbcvr"]
+[ext_resource type="PackedScene" uid="uid://cfaiocph8or1l" path="res://scenes/player_2b.tscn" id="4_0u6lv"]
+[ext_resource type="Script" uid="uid://cernl378gesq8" path="res://scripts/player_1beach.gd" id="4_fiuo2"]
+[ext_resource type="Script" uid="uid://bbvgpltwlsgjk" path="res://scripts/player_2beach.gd" id="6_1tcq2"]
+[ext_resource type="PackedScene" uid="uid://ca3hnsv7jpdql" path="res://scenes/fish.tscn" id="9_8fw3y"]
+[ext_resource type="Script" uid="uid://c3rw06umyajpk" path="res://scripts/fish.gd" id="10_tckda"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_tckda"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_1ahx6")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+offset_right = 1150.0
+offset_bottom = 650.0
+texture = ExtResource("2_1e4c6")
+stretch_mode = 1
+
+[node name="fishroad1" parent="TextureRect" instance=ExtResource("3_jurps")]
+position = Vector2(1027, 546)
+
+[node name="fishroad2" parent="TextureRect" instance=ExtResource("3_jurps")]
+position = Vector2(67, 544)
+
+[node name="TextureRect2" type="TextureRect" parent="."]
+offset_right = 1150.0
+offset_bottom = 505.0
+texture = ExtResource("3_1tcq2")
+stretch_mode = 1
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="score_label1" type="Label" parent="CanvasLayer"]
+offset_left = 33.0
+offset_top = 2.0
+offset_right = 158.0
+offset_bottom = 62.0
+
+[node name="score_label2" type="Label" parent="CanvasLayer"]
+offset_left = 1001.0
+offset_top = -2.0
+offset_right = 1117.0
+offset_bottom = 56.0
+
+[node name="player1b" parent="." instance=ExtResource("3_vbcvr")]
+position = Vector2(853, 599)
+script = ExtResource("4_fiuo2")
+
+[node name="player2b" parent="." instance=ExtResource("4_0u6lv")]
+position = Vector2(234, 591)
+script = ExtResource("6_1tcq2")
+
+[node name="fish" parent="." instance=ExtResource("9_8fw3y")]
+position = Vector2(44, -39)
+script = ExtResource("10_tckda")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+offset_left = 525.0
+offset_top = -39.0
+offset_right = 769.0
+offset_bottom = 94.0
+
+[node name="counter_label" type="Label" parent="HBoxContainer"]
+layout_mode = 2
+text = "00"
+label_settings = SubResource("LabelSettings_tckda")
+horizontal_alignment = 1
+vertical_alignment = 1

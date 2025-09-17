@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://dyf4geckiqbc8"]
+
+[ext_resource type="Texture2D" uid="uid://bs5lhcpfa6tqe" path="res://ricky.png" id="1_byvnx"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_kjwfp"]
+radius = 14.0
+height = 46.0
+
+[node name="player2d" type="CharacterBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.352, 0.352)
+texture = ExtResource("1_byvnx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CapsuleShape2D_kjwfp")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]

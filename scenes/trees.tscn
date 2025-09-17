@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://c51t8o3761apj"]
+
+[ext_resource type="Texture2D" uid="uid://d2qwmsxke5i55" path="res://assets/textures/world/Tree.png" id="1_lvwx8"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_lvwx8"]
+radius = 24.0
+height = 78.0
+
+[node name="trees" type="StaticBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(1, -0.999996)
+scale = Vector2(2.25, 1.91667)
+texture = ExtResource("1_lvwx8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CapsuleShape2D_lvwx8")

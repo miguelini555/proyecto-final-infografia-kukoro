@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://bqmuio72vuugl"]
+
+[ext_resource type="Texture2D" uid="uid://cxu234e5oomp3" path="res://fishroad.png" id="1_doc1d"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_doc1d"]
+radius = 4.23702
+height = 75.3634
+
+[node name="fishroad" type="Area2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_doc1d")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+rotation = 0.836882
+shape = SubResource("CapsuleShape2D_doc1d")

@@ -1,0 +1,569 @@
+[gd_scene load_steps=15 format=3 uid="uid://b2km2flfwovf6"]
+
+[ext_resource type="Texture2D" uid="uid://f5c86pyxevhv" path="res://assets/textures/world/GrassBackground.png" id="1_nur1w"]
+[ext_resource type="Script" uid="uid://bctc1ivtgwsnx" path="res://scripts/bosque.gd" id="1_v4s7n"]
+[ext_resource type="PackedScene" uid="uid://c51t8o3761apj" path="res://scenes/trees.tscn" id="2_bcm3e"]
+[ext_resource type="PackedScene" uid="uid://fbdtn4srwiwb" path="res://scenes/bushes.tscn" id="4_jsrwp"]
+[ext_resource type="PackedScene" uid="uid://do6minjlya2do" path="res://scenes/nuts.tscn" id="5_f784t"]
+[ext_resource type="Script" uid="uid://m6tulyku2n3h" path="res://scripts/canvas_layer.gd" id="6_fg14b"]
+[ext_resource type="PackedScene" uid="uid://wcef3lcf6kna" path="res://scenes/player_1.tscn" id="6_p313m"]
+[ext_resource type="Script" uid="uid://bs4dsi82k0s1e" path="res://scripts/nuts.gd" id="6_yp07r"]
+[ext_resource type="PackedScene" uid="uid://bh3dujskp0ioj" path="res://scenes/player_2.tscn" id="7_b4s8q"]
+[ext_resource type="Script" uid="uid://4ctec6wre56f" path="res://scripts/player_1.gd" id="7_hveib"]
+[ext_resource type="Script" uid="uid://dcpgvwnukrxpg" path="res://scripts/player_2.gd" id="9_cb3t3"]
+
+[sub_resource type="FontFile" id="FontFile_jsrwp"]
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+cache/0/2/0/ascent = 0.0
+cache/0/2/0/descent = 0.0
+cache/0/2/0/underline_position = 0.0
+cache/0/2/0/underline_thickness = 0.0
+cache/0/2/0/scale = 1.0
+cache/0/3/0/ascent = 0.0
+cache/0/3/0/descent = 0.0
+cache/0/3/0/underline_position = 0.0
+cache/0/3/0/underline_thickness = 0.0
+cache/0/3/0/scale = 1.0
+cache/0/4/0/ascent = 0.0
+cache/0/4/0/descent = 0.0
+cache/0/4/0/underline_position = 0.0
+cache/0/4/0/underline_thickness = 0.0
+cache/0/4/0/scale = 1.0
+cache/0/5/0/ascent = 0.0
+cache/0/5/0/descent = 0.0
+cache/0/5/0/underline_position = 0.0
+cache/0/5/0/underline_thickness = 0.0
+cache/0/5/0/scale = 1.0
+cache/0/6/0/ascent = 0.0
+cache/0/6/0/descent = 0.0
+cache/0/6/0/underline_position = 0.0
+cache/0/6/0/underline_thickness = 0.0
+cache/0/6/0/scale = 1.0
+cache/0/7/0/ascent = 0.0
+cache/0/7/0/descent = 0.0
+cache/0/7/0/underline_position = 0.0
+cache/0/7/0/underline_thickness = 0.0
+cache/0/7/0/scale = 1.0
+cache/0/8/0/ascent = 0.0
+cache/0/8/0/descent = 0.0
+cache/0/8/0/underline_position = 0.0
+cache/0/8/0/underline_thickness = 0.0
+cache/0/8/0/scale = 1.0
+cache/0/9/0/ascent = 0.0
+cache/0/9/0/descent = 0.0
+cache/0/9/0/underline_position = 0.0
+cache/0/9/0/underline_thickness = 0.0
+cache/0/9/0/scale = 1.0
+cache/0/10/0/ascent = 0.0
+cache/0/10/0/descent = 0.0
+cache/0/10/0/underline_position = 0.0
+cache/0/10/0/underline_thickness = 0.0
+cache/0/10/0/scale = 1.0
+cache/0/11/0/ascent = 0.0
+cache/0/11/0/descent = 0.0
+cache/0/11/0/underline_position = 0.0
+cache/0/11/0/underline_thickness = 0.0
+cache/0/11/0/scale = 1.0
+cache/0/12/0/ascent = 0.0
+cache/0/12/0/descent = 0.0
+cache/0/12/0/underline_position = 0.0
+cache/0/12/0/underline_thickness = 0.0
+cache/0/12/0/scale = 1.0
+cache/0/13/0/ascent = 0.0
+cache/0/13/0/descent = 0.0
+cache/0/13/0/underline_position = 0.0
+cache/0/13/0/underline_thickness = 0.0
+cache/0/13/0/scale = 1.0
+cache/0/14/0/ascent = 0.0
+cache/0/14/0/descent = 0.0
+cache/0/14/0/underline_position = 0.0
+cache/0/14/0/underline_thickness = 0.0
+cache/0/14/0/scale = 1.0
+cache/0/15/0/ascent = 0.0
+cache/0/15/0/descent = 0.0
+cache/0/15/0/underline_position = 0.0
+cache/0/15/0/underline_thickness = 0.0
+cache/0/15/0/scale = 1.0
+cache/0/17/0/ascent = 0.0
+cache/0/17/0/descent = 0.0
+cache/0/17/0/underline_position = 0.0
+cache/0/17/0/underline_thickness = 0.0
+cache/0/17/0/scale = 1.0
+cache/0/18/0/ascent = 0.0
+cache/0/18/0/descent = 0.0
+cache/0/18/0/underline_position = 0.0
+cache/0/18/0/underline_thickness = 0.0
+cache/0/18/0/scale = 1.0
+cache/0/19/0/ascent = 0.0
+cache/0/19/0/descent = 0.0
+cache/0/19/0/underline_position = 0.0
+cache/0/19/0/underline_thickness = 0.0
+cache/0/19/0/scale = 1.0
+cache/0/20/0/ascent = 0.0
+cache/0/20/0/descent = 0.0
+cache/0/20/0/underline_position = 0.0
+cache/0/20/0/underline_thickness = 0.0
+cache/0/20/0/scale = 1.0
+cache/0/21/0/ascent = 0.0
+cache/0/21/0/descent = 0.0
+cache/0/21/0/underline_position = 0.0
+cache/0/21/0/underline_thickness = 0.0
+cache/0/21/0/scale = 1.0
+cache/0/22/0/ascent = 0.0
+cache/0/22/0/descent = 0.0
+cache/0/22/0/underline_position = 0.0
+cache/0/22/0/underline_thickness = 0.0
+cache/0/22/0/scale = 1.0
+cache/0/23/0/ascent = 0.0
+cache/0/23/0/descent = 0.0
+cache/0/23/0/underline_position = 0.0
+cache/0/23/0/underline_thickness = 0.0
+cache/0/23/0/scale = 1.0
+cache/0/24/0/ascent = 0.0
+cache/0/24/0/descent = 0.0
+cache/0/24/0/underline_position = 0.0
+cache/0/24/0/underline_thickness = 0.0
+cache/0/24/0/scale = 1.0
+cache/0/25/0/ascent = 0.0
+cache/0/25/0/descent = 0.0
+cache/0/25/0/underline_position = 0.0
+cache/0/25/0/underline_thickness = 0.0
+cache/0/25/0/scale = 1.0
+cache/0/26/0/ascent = 0.0
+cache/0/26/0/descent = 0.0
+cache/0/26/0/underline_position = 0.0
+cache/0/26/0/underline_thickness = 0.0
+cache/0/26/0/scale = 1.0
+cache/0/27/0/ascent = 0.0
+cache/0/27/0/descent = 0.0
+cache/0/27/0/underline_position = 0.0
+cache/0/27/0/underline_thickness = 0.0
+cache/0/27/0/scale = 1.0
+cache/0/28/0/ascent = 0.0
+cache/0/28/0/descent = 0.0
+cache/0/28/0/underline_position = 0.0
+cache/0/28/0/underline_thickness = 0.0
+cache/0/28/0/scale = 1.0
+cache/0/29/0/ascent = 0.0
+cache/0/29/0/descent = 0.0
+cache/0/29/0/underline_position = 0.0
+cache/0/29/0/underline_thickness = 0.0
+cache/0/29/0/scale = 1.0
+cache/0/30/0/ascent = 0.0
+cache/0/30/0/descent = 0.0
+cache/0/30/0/underline_position = 0.0
+cache/0/30/0/underline_thickness = 0.0
+cache/0/30/0/scale = 1.0
+cache/0/31/0/ascent = 0.0
+cache/0/31/0/descent = 0.0
+cache/0/31/0/underline_position = 0.0
+cache/0/31/0/underline_thickness = 0.0
+cache/0/31/0/scale = 1.0
+cache/0/32/0/ascent = 0.0
+cache/0/32/0/descent = 0.0
+cache/0/32/0/underline_position = 0.0
+cache/0/32/0/underline_thickness = 0.0
+cache/0/32/0/scale = 1.0
+cache/0/33/0/ascent = 0.0
+cache/0/33/0/descent = 0.0
+cache/0/33/0/underline_position = 0.0
+cache/0/33/0/underline_thickness = 0.0
+cache/0/33/0/scale = 1.0
+cache/0/34/0/ascent = 0.0
+cache/0/34/0/descent = 0.0
+cache/0/34/0/underline_position = 0.0
+cache/0/34/0/underline_thickness = 0.0
+cache/0/34/0/scale = 1.0
+cache/0/35/0/ascent = 0.0
+cache/0/35/0/descent = 0.0
+cache/0/35/0/underline_position = 0.0
+cache/0/35/0/underline_thickness = 0.0
+cache/0/35/0/scale = 1.0
+cache/0/36/0/ascent = 0.0
+cache/0/36/0/descent = 0.0
+cache/0/36/0/underline_position = 0.0
+cache/0/36/0/underline_thickness = 0.0
+cache/0/36/0/scale = 1.0
+cache/0/37/0/ascent = 0.0
+cache/0/37/0/descent = 0.0
+cache/0/37/0/underline_position = 0.0
+cache/0/37/0/underline_thickness = 0.0
+cache/0/37/0/scale = 1.0
+cache/0/38/0/ascent = 0.0
+cache/0/38/0/descent = 0.0
+cache/0/38/0/underline_position = 0.0
+cache/0/38/0/underline_thickness = 0.0
+cache/0/38/0/scale = 1.0
+cache/0/39/0/ascent = 0.0
+cache/0/39/0/descent = 0.0
+cache/0/39/0/underline_position = 0.0
+cache/0/39/0/underline_thickness = 0.0
+cache/0/39/0/scale = 1.0
+cache/0/40/0/ascent = 0.0
+cache/0/40/0/descent = 0.0
+cache/0/40/0/underline_position = 0.0
+cache/0/40/0/underline_thickness = 0.0
+cache/0/40/0/scale = 1.0
+
+[sub_resource type="FontFile" id="FontFile_f784t"]
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+cache/0/40/0/ascent = 0.0
+cache/0/40/0/descent = 0.0
+cache/0/40/0/underline_position = 0.0
+cache/0/40/0/underline_thickness = 0.0
+cache/0/40/0/scale = 1.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_cb3t3"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_v4s7n")
+
+[node name="TextureRectBackground" type="TextureRect" parent="."]
+offset_top = 3.0
+offset_right = 1150.0
+offset_bottom = 653.0
+texture = ExtResource("1_nur1w")
+stretch_mode = 1
+
+[node name="trees" parent="TextureRectBackground" instance=ExtResource("2_bcm3e")]
+position = Vector2(33, 36)
+
+[node name="trees2" parent="TextureRectBackground" instance=ExtResource("2_bcm3e")]
+position = Vector2(33, 36)
+
+[node name="trees" parent="TextureRectBackground/trees2" instance=ExtResource("2_bcm3e")]
+position = Vector2(60, 0)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(64, -2)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(60, 1)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(61, 0)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(62, 0)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(66, -1)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(66, -1)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(68, 0)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(63, -1)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(64, 1)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(65, 0)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(68, -1)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(64, -1)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(70, 0)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(65, 1)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(61, 1)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(59, -1)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(-1092, 590)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(58, 3)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(60, 0)
+
+[node name="trees2" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(122, 1)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees2" instance=ExtResource("2_bcm3e")]
+position = Vector2(64, 1)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees2/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(66, 0)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees2/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(66, -3)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees2/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(64, 1)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees2/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(64, 1)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees2/trees/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(64, 1)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees2/trees/trees/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(64, 1)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees2/trees/trees/trees/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(64, 1)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees2/trees/trees/trees/trees/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(64, 1)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(64, 1)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(64, 1)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(64, 1)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(64, 1)
+
+[node name="trees" parent="TextureRectBackground/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees2/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees/trees" instance=ExtResource("2_bcm3e")]
+position = Vector2(68, 1)
+
+[node name="bushes" parent="TextureRectBackground" instance=ExtResource("4_jsrwp")]
+position = Vector2(143, 169)
+
+[node name="bushes" parent="TextureRectBackground/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(2, 53)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(2, 53)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(2, 53)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(-3, 63)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(-4, 63)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(-1, 52)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(-1, 53)
+
+[node name="bushes2" parent="TextureRectBackground/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(149, 175)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2" instance=ExtResource("4_jsrwp")]
+position = Vector2(713, -229)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(2, 53)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(2, 53)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(2, 53)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(2, 53)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(2, 53)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(3, 58)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(-803, -98)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(2, -176)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(74, -2)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(75, -1)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(75, -1)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(511, 276)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(-63, 1)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(-162, 112)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(0, -62)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(-1, -56)
+
+[node name="bushes2" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(0, -119)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes2" instance=ExtResource("4_jsrwp")]
+position = Vector2(-93, -267)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes2/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(0, 58)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes2/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(0, 58)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes2/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(-187, 4)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes2/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(-156, 54)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes2/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(153, 8)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(0, 62)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(-155, 203)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(3, -59)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(70, -2)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(70, -2)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(445, -119)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(0, -140)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(65, 0)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(-241, -9)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(0, -60)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(0, -60)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(172, 60)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(-288, 390)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(-2, -60)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(-2, -60)
+
+[node name="bushes" parent="TextureRectBackground/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes2/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes/bushes" instance=ExtResource("4_jsrwp")]
+position = Vector2(-1, -59)
+
+[node name="nuts7" parent="." instance=ExtResource("5_f784t")]
+position = Vector2(787, 546)
+script = ExtResource("6_yp07r")
+
+[node name="nuts8" parent="." instance=ExtResource("5_f784t")]
+position = Vector2(555, 105)
+script = ExtResource("6_yp07r")
+
+[node name="nuts6" parent="." instance=ExtResource("5_f784t")]
+position = Vector2(652, 541)
+script = ExtResource("6_yp07r")
+
+[node name="nuts5" parent="." instance=ExtResource("5_f784t")]
+position = Vector2(937, 151)
+script = ExtResource("6_yp07r")
+
+[node name="nuts4" parent="." instance=ExtResource("5_f784t")]
+position = Vector2(945, 363)
+script = ExtResource("6_yp07r")
+
+[node name="nuts3" parent="." instance=ExtResource("5_f784t")]
+position = Vector2(206, 547)
+script = ExtResource("6_yp07r")
+
+[node name="nuts2" parent="." instance=ExtResource("5_f784t")]
+position = Vector2(366, 546)
+script = ExtResource("6_yp07r")
+
+[node name="nuts" parent="." instance=ExtResource("5_f784t")]
+position = Vector2(218, 272)
+script = ExtResource("6_yp07r")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+script = ExtResource("6_fg14b")
+
+[node name="score1" type="Label" parent="CanvasLayer"]
+offset_left = 954.0
+offset_top = 1.0
+offset_right = 1135.0
+offset_bottom = 56.0
+theme_override_fonts/font = SubResource("FontFile_jsrwp")
+theme_override_font_sizes/font_size = 40
+text = "Player1 : 0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="score2" type="Label" parent="CanvasLayer"]
+offset_right = 181.0
+offset_bottom = 57.0
+theme_override_fonts/font = SubResource("FontFile_f784t")
+theme_override_font_sizes/font_size = 40
+text = "Player2 : 0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="player1" parent="." instance=ExtResource("6_p313m")]
+position = Vector2(1095, 128)
+script = ExtResource("7_hveib")
+
+[node name="player2" parent="." instance=ExtResource("7_b4s8q")]
+position = Vector2(55, 512)
+script = ExtResource("9_cb3t3")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+offset_left = 478.0
+offset_right = 636.0
+offset_bottom = 65.0
+
+[node name="counter_label" type="Label" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 5
+text = "00"
+label_settings = SubResource("LabelSettings_cb3t3")
+horizontal_alignment = 1
+vertical_alignment = 1

@@ -1,0 +1,121 @@
+[gd_scene load_steps=9 format=3 uid="uid://cih8i4tt4g2sn"]
+
+[ext_resource type="Texture2D" uid="uid://bxrnkoxvc0nrc" path="res://kukoromainscreen.jpg" id="1_o5qli"]
+[ext_resource type="Script" uid="uid://p6txde0x5vak" path="res://scripts/main.gd" id="1_sugp2"]
+[ext_resource type="Texture2D" uid="uid://ma4vo07yn8bh" path="res://icon.svg" id="2_0wfyh"]
+[ext_resource type="Texture2D" uid="uid://bompelsorgqd1" path="res://coverplayaorg.png" id="4_tefeu"]
+[ext_resource type="Texture2D" uid="uid://ch0u0sj711tet" path="res://coverbosqueorg.png" id="5_o6xl0"]
+[ext_resource type="Texture2D" uid="uid://bm8lw7530n40y" path="res://coverdessertorg.png" id="6_tipki"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ig7tw"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_sugp2"]
+
+[node name="main" type="Node2D"]
+script = ExtResource("1_sugp2")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+offset_right = 1155.0
+offset_bottom = 648.0
+texture = ExtResource("1_o5qli")
+
+[node name="Label" type="Label" parent="."]
+offset_left = 484.0
+offset_top = 416.0
+offset_right = 729.0
+offset_bottom = 471.0
+text = "Escoja un escenario:"
+label_settings = SubResource("LabelSettings_ig7tw")
+horizontal_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+offset_left = 34.0
+offset_top = 444.0
+offset_right = 360.0
+offset_bottom = 791.0
+theme_override_constants/separation = 20
+
+[node name="playa" type="TextureButton" parent="VBoxContainer"]
+custom_minimum_size = Vector2(100, 150)
+layout_mode = 2
+texture_normal = ExtResource("2_0wfyh")
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="VBoxContainer/playa"]
+layout_mode = 0
+offset_left = -3.0
+offset_top = 137.0
+offset_right = 289.0
+offset_bottom = 215.0
+text = "Playa"
+label_settings = SubResource("LabelSettings_sugp2")
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/playa"]
+layout_mode = 0
+offset_left = 1.0
+offset_right = 325.0
+offset_bottom = 151.0
+texture = ExtResource("4_tefeu")
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="."]
+custom_minimum_size = Vector2(100, 150)
+offset_left = 436.0
+offset_top = 445.0
+offset_right = 760.0
+offset_bottom = 790.0
+theme_override_constants/separation = 20
+
+[node name="bosque" type="TextureButton" parent="VBoxContainer2"]
+custom_minimum_size = Vector2(100, 150)
+layout_mode = 2
+texture_normal = ExtResource("2_0wfyh")
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="VBoxContainer2/bosque"]
+layout_mode = 0
+offset_left = 45.0
+offset_top = 143.0
+offset_right = 273.0
+offset_bottom = 209.0
+text = "Bosque"
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer2/bosque"]
+layout_mode = 0
+offset_right = 323.0
+offset_bottom = 149.0
+texture = ExtResource("5_o6xl0")
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="."]
+offset_left = 808.0
+offset_top = 447.0
+offset_right = 1135.0
+offset_bottom = 785.0
+
+[node name="desierto" type="TextureButton" parent="VBoxContainer3"]
+custom_minimum_size = Vector2(100, 150)
+layout_mode = 2
+texture_normal = ExtResource("2_0wfyh")
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="VBoxContainer3/desierto"]
+layout_mode = 0
+offset_left = 132.0
+offset_top = 162.0
+offset_right = 198.0
+offset_bottom = 185.0
+text = "Desierto"
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer3/desierto"]
+layout_mode = 0
+offset_right = 327.0
+offset_bottom = 153.0
+texture = ExtResource("6_tipki")

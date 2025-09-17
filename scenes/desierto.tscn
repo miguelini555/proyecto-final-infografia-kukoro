@@ -1,0 +1,157 @@
+[gd_scene load_steps=12 format=3 uid="uid://b2km2flfwovf6"]
+
+[ext_resource type="Script" uid="uid://br3pwtv6lbc1m" path="res://scripts/desierto.gd" id="1_2342g"]
+[ext_resource type="Texture2D" uid="uid://dfvt0wbh6ot1m" path="res://assets/textures/world/DesertBackground.png" id="2_e355p"]
+[ext_resource type="Script" uid="uid://2ohporl11hwp" path="res://scripts/canvas_layer1.gd" id="3_8tu5l"]
+[ext_resource type="PackedScene" uid="uid://miq4sdtxnfer" path="res://scenes/house.tscn" id="3_ur3n2"]
+[ext_resource type="PackedScene" uid="uid://b4sd08ga2mwny" path="res://scenes/player_1d.tscn" id="3_v57ac"]
+[ext_resource type="PackedScene" uid="uid://dyf4geckiqbc8" path="res://scenes/player_2d.tscn" id="4_4iwtg"]
+[ext_resource type="Script" uid="uid://db7dms3yevs4l" path="res://scripts/player_1dessert.gd" id="4_bd0dt"]
+[ext_resource type="PackedScene" uid="uid://cqbhcvyoo07mg" path="res://scenes/cactus.tscn" id="4_od8d2"]
+[ext_resource type="Script" uid="uid://dkvyk0ncqn3re" path="res://scripts/player_2dessert.gd" id="6_bd0dt"]
+[ext_resource type="PackedScene" uid="uid://bvgkdt65jm8m8" path="res://scenes/fireball.tscn" id="7_ttydy"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ttydy"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_2342g")
+
+[node name="TextureRectBackground" type="TextureRect" parent="."]
+offset_right = 1150.0
+offset_bottom = 650.0
+texture = ExtResource("2_e355p")
+stretch_mode = 1
+
+[node name="house" parent="TextureRectBackground" instance=ExtResource("3_ur3n2")]
+position = Vector2(137, 118)
+
+[node name="house" parent="TextureRectBackground/house" instance=ExtResource("3_ur3n2")]
+position = Vector2(79, 0)
+
+[node name="house" parent="TextureRectBackground/house/house" instance=ExtResource("3_ur3n2")]
+position = Vector2(79, 0)
+
+[node name="house" parent="TextureRectBackground/house/house/house" instance=ExtResource("3_ur3n2")]
+position = Vector2(79, 0)
+
+[node name="house" parent="TextureRectBackground/house/house/house/house" instance=ExtResource("3_ur3n2")]
+position = Vector2(79, 0)
+
+[node name="house" parent="TextureRectBackground/house/house/house/house/house" instance=ExtResource("3_ur3n2")]
+position = Vector2(79, 0)
+
+[node name="house" parent="TextureRectBackground/house/house/house/house/house/house" instance=ExtResource("3_ur3n2")]
+position = Vector2(79, 0)
+
+[node name="house" parent="TextureRectBackground/house/house/house/house/house/house/house" instance=ExtResource("3_ur3n2")]
+position = Vector2(79, 0)
+
+[node name="house" parent="TextureRectBackground/house/house/house/house/house/house/house/house" instance=ExtResource("3_ur3n2")]
+position = Vector2(79, 0)
+
+[node name="house" parent="TextureRectBackground/house/house/house/house/house/house/house/house/house" instance=ExtResource("3_ur3n2")]
+position = Vector2(79, 0)
+
+[node name="house" parent="TextureRectBackground/house/house/house/house/house/house/house/house/house/house" instance=ExtResource("3_ur3n2")]
+position = Vector2(79, 0)
+
+[node name="house" parent="TextureRectBackground/house/house/house/house/house/house/house/house/house/house/house" instance=ExtResource("3_ur3n2")]
+position = Vector2(79, 0)
+
+[node name="house" parent="TextureRectBackground/house/house/house/house/house/house/house/house/house/house/house/house" instance=ExtResource("3_ur3n2")]
+position = Vector2(-891, 488)
+
+[node name="house" parent="TextureRectBackground/house/house/house/house/house/house/house/house/house/house/house/house/house" instance=ExtResource("3_ur3n2")]
+position = Vector2(82, -1)
+
+[node name="house" parent="TextureRectBackground/house/house/house/house/house/house/house/house/house/house/house/house/house/house" instance=ExtResource("3_ur3n2")]
+position = Vector2(82, -1)
+
+[node name="house" parent="TextureRectBackground/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house" instance=ExtResource("3_ur3n2")]
+position = Vector2(82, -1)
+
+[node name="house" parent="TextureRectBackground/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house" instance=ExtResource("3_ur3n2")]
+position = Vector2(82, -1)
+
+[node name="house" parent="TextureRectBackground/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house" instance=ExtResource("3_ur3n2")]
+position = Vector2(82, -1)
+
+[node name="house" parent="TextureRectBackground/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house" instance=ExtResource("3_ur3n2")]
+position = Vector2(82, -1)
+
+[node name="house" parent="TextureRectBackground/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house" instance=ExtResource("3_ur3n2")]
+position = Vector2(82, -1)
+
+[node name="house" parent="TextureRectBackground/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house" instance=ExtResource("3_ur3n2")]
+position = Vector2(82, -1)
+
+[node name="house" parent="TextureRectBackground/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house" instance=ExtResource("3_ur3n2")]
+position = Vector2(82, -1)
+
+[node name="house" parent="TextureRectBackground/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house" instance=ExtResource("3_ur3n2")]
+position = Vector2(82, -1)
+
+[node name="house" parent="TextureRectBackground/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house/house" instance=ExtResource("3_ur3n2")]
+position = Vector2(82, -1)
+
+[node name="cactus" parent="TextureRectBackground" instance=ExtResource("4_od8d2")]
+position = Vector2(839, 517)
+
+[node name="cactus" parent="TextureRectBackground/cactus" instance=ExtResource("4_od8d2")]
+position = Vector2(-576, -323)
+
+[node name="cactus" parent="TextureRectBackground/cactus/cactus" instance=ExtResource("4_od8d2")]
+position = Vector2(-170, 326)
+
+[node name="cactus" parent="TextureRectBackground/cactus/cactus/cactus" instance=ExtResource("4_od8d2")]
+position = Vector2(933, -320)
+
+[node name="cactus" parent="TextureRectBackground/cactus/cactus/cactus/cactus" instance=ExtResource("4_od8d2")]
+position = Vector2(-458, 277)
+
+[node name="cactus" parent="TextureRectBackground/cactus/cactus/cactus/cactus/cactus" instance=ExtResource("4_od8d2")]
+position = Vector2(65, -249)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+script = ExtResource("3_8tu5l")
+
+[node name="life_label" type="Label" parent="CanvasLayer"]
+offset_left = 999.0
+offset_top = 2.0
+offset_right = 1149.0
+offset_bottom = 86.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="life_label2" type="Label" parent="CanvasLayer"]
+offset_left = 4.0
+offset_top = 3.0
+offset_right = 178.0
+offset_bottom = 84.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="player1d" parent="." instance=ExtResource("3_v57ac")]
+position = Vector2(963, 320)
+script = ExtResource("4_bd0dt")
+
+[node name="player2d" parent="." instance=ExtResource("4_4iwtg")]
+position = Vector2(206, 317)
+script = ExtResource("6_bd0dt")
+
+[node name="fireball" parent="." instance=ExtResource("7_ttydy")]
+position = Vector2(293, -40)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+offset_left = 490.0
+offset_top = 2.0
+offset_right = 677.0
+offset_bottom = 90.0
+
+[node name="counter_label" type="Label" parent="HBoxContainer"]
+layout_mode = 2
+text = "oo
+"
+label_settings = SubResource("LabelSettings_ttydy")
+horizontal_alignment = 1
+vertical_alignment = 1
